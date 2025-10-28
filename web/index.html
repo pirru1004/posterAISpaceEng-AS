@@ -1,0 +1,324 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Business Consulting Studio</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <header class="hero" id="inicio">
+        <nav class="navbar">
+            <a class="brand" href="#inicio">Business Studio</a>
+            <button class="menu-toggle" aria-label="Abrir menú">
+                <span></span>
+                <span></span>
+                <span></span>
+            </button>
+            <ul class="nav-links">
+                <li><a href="#inicio">Inicio</a></li>
+                <li><a href="#servicios">Servicios</a></li>
+                <li><a href="#proceso">Proceso</a></li>
+                <li><a href="#portafolio">Portafolio</a></li>
+                <li><a href="#equipo">Equipo</a></li>
+                <li><a href="#contacto">Contacto</a></li>
+            </ul>
+        </nav>
+        <div class="hero-content">
+            <div class="hero-copy">
+                <p class="eyebrow">Agencia creativa boutique</p>
+                <h1>Hacemos que tu marca cobre vida con experiencias memorables.</h1>
+                <p class="lead">Estrategia, diseño y storytelling que conectan con tus clientes potenciales y elevan el valor de tu negocio.</p>
+                <div class="hero-actions">
+                    <button class="btn primary" data-scroll="#contacto">Agenda una llamada</button>
+                    <button class="btn ghost" data-modal="videoModal">Ver presentación</button>
+                </div>
+            </div>
+            <figure class="hero-media">
+                <img src="assets/hero-placeholder.jpg" alt="Marca proyectándose" class="placeholder" data-slot="hero-image">
+                <figcaption>Reemplaza <code>assets/hero-placeholder.jpg</code> con tu imagen principal.</figcaption>
+            </figure>
+        </div>
+    </header>
+
+    <main>
+        <section class="section" id="servicios">
+            <div class="section-header">
+                <p class="eyebrow">¿Qué hacemos?</p>
+                <h2>Servicios integrales para impulsar tu empresa</h2>
+                <p class="lead">Creamos soluciones personalizadas que combinan estrategia, creatividad y tecnología.</p>
+            </div>
+            <div class="services-grid">
+                <article class="card">
+                    <img src="assets/service-branding.jpg" alt="Branding" class="placeholder" data-slot="servicio-branding">
+                    <h3>Branding estratégico</h3>
+                    <p>Definimos la esencia de tu marca y diseñamos identidades visuales consistentes que resaltan en tu mercado.</p>
+                    <button class="btn link" data-modal="brandingModal">Ver detalles</button>
+                </article>
+                <article class="card">
+                    <img src="assets/service-marketing.jpg" alt="Marketing" class="placeholder" data-slot="servicio-marketing">
+                    <h3>Marketing digital</h3>
+                    <p>Campañas multicanal optimizadas para adquisición y fidelización con métricas claras y reportes accionables.</p>
+                    <button class="btn link" data-modal="marketingModal">Ver detalles</button>
+                </article>
+                <article class="card">
+                    <img src="assets/service-experiences.jpg" alt="Experiencias" class="placeholder" data-slot="servicio-experiencias">
+                    <h3>Experiencias inmersivas</h3>
+                    <p>Activaciones, eventos y contenido interactivo que generan conexiones reales con tus audiencias.</p>
+                    <button class="btn link" data-modal="experienciasModal">Ver detalles</button>
+                </article>
+            </div>
+        </section>
+
+        <section class="section alt" id="proceso">
+            <div class="section-header">
+                <p class="eyebrow">Nuestro enfoque</p>
+                <h2>Un proceso colaborativo y medible</h2>
+            </div>
+            <div class="timeline">
+                <div class="timeline-step">
+                    <span class="step-number">01</span>
+                    <h3>Diagnóstico</h3>
+                    <p>Sesiones inmersivas para entender tus objetivos, audiencia y retos. Conectamos datos con insights accionables.</p>
+                </div>
+                <div class="timeline-step">
+                    <span class="step-number">02</span>
+                    <h3>Co-creación</h3>
+                    <p>Workshops con tu equipo para prototipar conceptos, probar mensajes clave y priorizar oportunidades.</p>
+                </div>
+                <div class="timeline-step">
+                    <span class="step-number">03</span>
+                    <h3>Implementación</h3>
+                    <p>Ejecutamos la estrategia con entregables listos para salir al mercado y acompañamiento continuo.</p>
+                </div>
+            </div>
+        </section>
+
+        <section class="section" id="portafolio">
+            <div class="section-header">
+                <p class="eyebrow">Casos de éxito</p>
+                <h2>Historias que generan resultados</h2>
+            </div>
+            <div class="portfolio-grid">
+                <figure class="portfolio-item" data-gallery="0">
+                    <img src="assets/project-01.jpg" alt="Proyecto 1" class="placeholder" data-slot="proyecto-1">
+                    <figcaption>Campaña integral para lanzamiento de producto tecnológico.</figcaption>
+                </figure>
+                <figure class="portfolio-item" data-gallery="1">
+                    <img src="assets/project-02.jpg" alt="Proyecto 2" class="placeholder" data-slot="proyecto-2">
+                    <figcaption>Estrategia de rebranding para cadena de hoteles boutique.</figcaption>
+                </figure>
+                <figure class="portfolio-item" data-gallery="2">
+                    <img src="assets/project-03.jpg" alt="Proyecto 3" class="placeholder" data-slot="proyecto-3">
+                    <figcaption>Evento inmersivo para comunidad fintech en Latam.</figcaption>
+                </figure>
+            </div>
+        </section>
+
+        <section class="section alt" id="equipo">
+            <div class="section-header">
+                <p class="eyebrow">Personas</p>
+                <h2>Un equipo multidisciplinario</h2>
+            </div>
+            <div class="team-grid">
+                <article class="team-card">
+                    <img src="assets/team-01.jpg" alt="Directora" class="placeholder" data-slot="equipo-1">
+                    <h3>Laura Méndez</h3>
+                    <p>Directora Estratégica</p>
+                    <button class="btn link" data-profile="0">Ver bio</button>
+                </article>
+                <article class="team-card">
+                    <img src="assets/team-02.jpg" alt="Director" class="placeholder" data-slot="equipo-2">
+                    <h3>Gabriel Torres</h3>
+                    <p>Director Creativo</p>
+                    <button class="btn link" data-profile="1">Ver bio</button>
+                </article>
+                <article class="team-card">
+                    <img src="assets/team-03.jpg" alt="Gerente" class="placeholder" data-slot="equipo-3">
+                    <h3>Sofía Rivas</h3>
+                    <p>Gerente de Experiencias</p>
+                    <button class="btn link" data-profile="2">Ver bio</button>
+                </article>
+            </div>
+        </section>
+
+        <section class="section testimonials">
+            <div class="section-header">
+                <p class="eyebrow">Testimonios</p>
+                <h2>Lo que dicen nuestros clientes</h2>
+            </div>
+            <div class="testimonial-carousel">
+                <button class="carousel-control prev" aria-label="Testimonio anterior">&#10094;</button>
+                <div class="testimonial-track">
+                    <article class="testimonial">
+                        <p>“Transformaron nuestra forma de conectar con clientes B2B. Los resultados se vieron en menos de 90 días.”</p>
+                        <h3>María Gómez</h3>
+                        <p class="role">CMO, NexaTech</p>
+                    </article>
+                    <article class="testimonial">
+                        <p>“El equipo supo plasmar nuestra esencia en cada punto de contacto. Hoy somos referentes en la industria.”</p>
+                        <h3>Juan Pérez</h3>
+                        <p class="role">CEO, Brio Hotels</p>
+                    </article>
+                    <article class="testimonial">
+                        <p>“Su metodología colaborativa nos permitió lanzar experiencias memorables que multiplicaron el engagement.”</p>
+                        <h3>Valeria Roldán</h3>
+                        <p class="role">Head of Events, FinLatam</p>
+                    </article>
+                </div>
+                <button class="carousel-control next" aria-label="Siguiente testimonio">&#10095;</button>
+            </div>
+        </section>
+
+        <section class="section cta" id="cta">
+            <div class="cta-box">
+                <h2>¿Listo para dar el siguiente paso?</h2>
+                <p>Agenda una sesión gratuita de descubrimiento y construyamos el camino ideal para tu marca.</p>
+                <div class="cta-actions">
+                    <button class="btn primary" data-scroll="#contacto">Agenda ahora</button>
+                    <a class="btn ghost" href="mailto:hola@businessstudio.com">Escríbenos</a>
+                </div>
+            </div>
+        </section>
+
+        <section class="section contact" id="contacto">
+            <div class="contact-card">
+                <div class="contact-info">
+                    <h2>Contacta a nuestro equipo</h2>
+                    <p>Completa el formulario y recibe una propuesta personalizada en menos de 48 horas.</p>
+                    <ul class="contact-details">
+                        <li><strong>Correo:</strong> hola@businessstudio.com</li>
+                        <li><strong>Teléfono:</strong> +52 55 1234 5678</li>
+                        <li><strong>Ubicación:</strong> Ciudad de México &amp; remoto</li>
+                    </ul>
+                </div>
+                <form class="contact-form" id="contactForm">
+                    <div class="form-group">
+                        <label for="nombre">Nombre completo</label>
+                        <input type="text" id="nombre" name="nombre" required>
+                    </div>
+                    <div class="form-group">
+                        <label for="email">Correo electrónico</label>
+                        <input type="email" id="email" name="email" required>
+                    </div>
+                    <div class="form-group">
+                        <label for="empresa">Empresa</label>
+                        <input type="text" id="empresa" name="empresa">
+                    </div>
+                    <div class="form-group">
+                        <label for="mensaje">Cuéntanos sobre tu proyecto</label>
+                        <textarea id="mensaje" name="mensaje" rows="4" required></textarea>
+                    </div>
+                    <button type="submit" class="btn primary full">Enviar mensaje</button>
+                    <p class="form-feedback" role="status" aria-live="polite"></p>
+                </form>
+            </div>
+        </section>
+    </main>
+
+    <footer class="footer">
+        <div class="footer-grid">
+            <div>
+                <h3>Business Studio</h3>
+                <p>Diseño, estrategia e innovación para marcas audaces.</p>
+            </div>
+            <div>
+                <h4>Mapa del sitio</h4>
+                <ul>
+                    <li><a href="#servicios">Servicios</a></li>
+                    <li><a href="#proceso">Proceso</a></li>
+                    <li><a href="#portafolio">Portafolio</a></li>
+                    <li><a href="#equipo">Equipo</a></li>
+                    <li><a href="#contacto">Contacto</a></li>
+                </ul>
+            </div>
+            <div>
+                <h4>Síguenos</h4>
+                <ul class="social-links">
+                    <li><a href="#" aria-label="Instagram">Instagram</a></li>
+                    <li><a href="#" aria-label="LinkedIn">LinkedIn</a></li>
+                    <li><a href="#" aria-label="YouTube">YouTube</a></li>
+                </ul>
+            </div>
+        </div>
+        <p class="footer-copy">© <span id="year"></span> Business Studio. Todos los derechos reservados.</p>
+    </footer>
+
+    <div class="modal" id="videoModal" role="dialog" aria-modal="true" aria-labelledby="videoModalTitle" hidden>
+        <div class="modal-content">
+            <button class="modal-close" data-close>&times;</button>
+            <h3 id="videoModalTitle">Presentación de Business Studio</h3>
+            <div class="modal-body">
+                <div class="video-embed">
+                    <iframe src="https://www.youtube.com/embed/dQw4w9WgXcQ" title="Video institucional" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <div class="modal" id="brandingModal" role="dialog" aria-modal="true" aria-labelledby="brandingModalTitle" hidden>
+        <div class="modal-content">
+            <button class="modal-close" data-close>&times;</button>
+            <h3 id="brandingModalTitle">Branding estratégico</h3>
+            <div class="modal-body">
+                <p>Profundizamos en la personalidad de tu marca, construimos manuales de identidad y diseñamos assets visuales coherentes para todos tus canales.</p>
+            </div>
+        </div>
+    </div>
+
+    <div class="modal" id="marketingModal" role="dialog" aria-modal="true" aria-labelledby="marketingModalTitle" hidden>
+        <div class="modal-content">
+            <button class="modal-close" data-close>&times;</button>
+            <h3 id="marketingModalTitle">Marketing digital</h3>
+            <div class="modal-body">
+                <p>Activamos campañas pagadas y orgánicas, optimizamos funnels de conversión y analizamos resultados para mejorar el ROI continuamente.</p>
+            </div>
+        </div>
+    </div>
+
+    <div class="modal" id="experienciasModal" role="dialog" aria-modal="true" aria-labelledby="experienciasModalTitle" hidden>
+        <div class="modal-content">
+            <button class="modal-close" data-close>&times;</button>
+            <h3 id="experienciasModalTitle">Experiencias inmersivas</h3>
+            <div class="modal-body">
+                <p>Diseñamos experiencias phygital que combinan espacios físicos con herramientas digitales para generar recuerdos inolvidables.</p>
+            </div>
+        </div>
+    </div>
+
+    <div class="modal" id="profileModal" role="dialog" aria-modal="true" aria-labelledby="profileModalTitle" hidden>
+        <div class="modal-content">
+            <button class="modal-close" data-close>&times;</button>
+            <h3 id="profileModalTitle">Conoce al equipo</h3>
+            <div class="modal-body">
+                <p class="profile-text"></p>
+            </div>
+        </div>
+    </div>
+
+    <div class="lightbox" id="galleryLightbox" hidden>
+        <div class="lightbox-content">
+            <button class="lightbox-close" data-close>&times;</button>
+            <img src="" alt="Detalle del proyecto" class="lightbox-image">
+            <p class="lightbox-caption"></p>
+        </div>
+    </div>
+
+    <template id="profileTemplate">
+        <div data-profile="0">
+            <strong>Laura Méndez</strong> lidera la visión estratégica con más de 12 años de experiencia asesorando a startups y empresas Fortune 500.
+        </div>
+        <div data-profile="1">
+            <strong>Gabriel Torres</strong> impulsa ideas creativas que combinan storytelling, motion graphics y experiencias interactivas.
+        </div>
+        <div data-profile="2">
+            <strong>Sofía Rivas</strong> coordina activaciones inmersivas y programas de fidelización con enfoque en comunidades.
+        </div>
+    </template>
+
+    <script src="script.js"></script>
+</body>
+</html>
